@@ -620,7 +620,7 @@ function walkNode(node, faqs, label) {
     if (!types.includes("Organization") || !types.includes("LocalBusiness")) {
       errors.push(`${label}: business JSON-LD must be Organization and LocalBusiness`);
     }
-    if (node.telephone !== "+19786473933") errors.push(`${label}: JSON-LD telephone must be +19786473933`);
+    if (Object.prototype.hasOwnProperty.call(node, "telephone")) errors.push(`${label}: JSON-LD must not include telephone`);
     if (node.name !== "Granite Models Automations") errors.push(`${label}: JSON-LD business name must be Granite Models Automations`);
   }
   for (const [key, value] of Object.entries(node)) {

@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Document intake and processing | Granite Models Automations</title>
-  <meta name="description" content="Documents sit until a person has time to pull out the fields that matter.">
+  <title>Document Intake Automation for Trade Offices | GMA</title>
+  <meta name="description" content="Map one document intake process, then set up a workflow that reads the files you define and drafts a summary or checklist. A person reviews it.">
   <link rel="canonical" href="https://granitemodels.store/document-intake/">
   <link rel="stylesheet" href="/css/site.css">
   <link rel="icon" href="/assets/brand/gma-icon-192.png" type="image/png" sizes="192x192">
@@ -30,6 +30,7 @@
         <summary class="menu-button">Menu</summary>
         <ul class="primary-nav">
           <li><a href="/">Home</a></li>
+          <li><a href="/products/">Shop programs</a></li>
           <li><details class="dropdown"><summary>Workflow Setup</summary><ul class="dropdown-menu">
             <li><a href="/workflow-automation/">Workflow setup hub</a></li>
             <li><a href="/workflow-map/">Workflow Map</a></li>
@@ -98,7 +99,53 @@
   </div>
     </div></article>
   </main>
-  <footer class="site-footer">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "LocalBusiness"
+      ],
+      "@id": "https://granitemodels.store/#org",
+      "name": "Granite Models Automations",
+      "url": "https://granitemodels.store/",
+      "logo": "https://granitemodels.store/assets/brand/gma-logo-clean.png",
+      "email": "granitemodels@gmail.com",
+      "description": "Based in Manchester, New Hampshire. Shop programs and workflow setup for trade businesses.",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "granitemodels@gmail.com"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://granitemodels.store/document-intake/#service",
+      "name": "Document intake and processing",
+      "serviceType": "Document intake workflow setup",
+      "description": "We map one intake process and can set up a workflow that reads the kinds of files you define and drafts a summary or checklist. A person reviews the draft.",
+      "provider": {
+        "@id": "https://granitemodels.store/#org"
+      },
+      "url": "https://granitemodels.store/document-intake/",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Workflow Map",
+          "price": "249",
+          "priceCurrency": "USD",
+          "description": "Map: 3 business days.",
+          "availability": "https://schema.org/InStock",
+          "url": "https://granitemodels.store/workflow-map/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<footer class="site-footer">
     <div class="wrap footer-grid">
       <div>
         <picture class="lockup lockup-footer">
@@ -110,6 +157,7 @@
       </div>
       <nav aria-label="Footer">
         <ul class="footer-links">
+          <li><a href="/products/">Shop programs</a></li>
           <li><a href="/workflow-automation/">Workflow setup</a></li>
           <li><a href="/workflow-map/">Workflow Map</a></li>
           <li><a href="/fabrication-shop-workflow-map/">Fab shop workflow map</a></li>

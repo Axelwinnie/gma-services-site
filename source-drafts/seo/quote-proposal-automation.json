@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "LocalBusiness"
+      ],
+      "@id": "https://granitemodels.store/#org",
+      "name": "Granite Models Automations",
+      "url": "https://granitemodels.store/",
+      "logo": "https://granitemodels.store/assets/brand/gma-logo-clean.png",
+      "email": "granitemodels@gmail.com",
+      "description": "Based in Manchester, New Hampshire. Shop programs and workflow setup for trade businesses.",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "granitemodels@gmail.com"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://granitemodels.store/quote-proposal-automation/#service",
+      "name": "Quote and proposal automation",
+      "serviceType": "Quote and proposal workflow setup",
+      "description": "We map that one process. If you approve a build, we set up a workflow in your accounts that drafts a quote or proposal from the inputs you define. A person reviews it before it goes to a customer.",
+      "provider": {
+        "@id": "https://granitemodels.store/#org"
+      },
+      "url": "https://granitemodels.store/quote-proposal-automation/",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Workflow Map",
+          "price": "249",
+          "priceCurrency": "USD",
+          "description": "Workflow Map: 3 business days ($249).",
+          "availability": "https://schema.org/InStock",
+          "url": "https://granitemodels.store/workflow-map/"
+        },
+        {
+          "@type": "Offer",
+          "name": "One Workflow Build",
+          "priceCurrency": "USD",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": "499",
+            "priceCurrency": "USD"
+          },
+          "description": "One Workflow Build: 7 business days ($499+)."
+        }
+      ]
+    }
+  ]
+}

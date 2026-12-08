@@ -38,13 +38,23 @@ const dlg = document.getElementById("picker") as HTMLDialogElement;
 function open(prog: string) {
   const plans = PLANS[prog] || [];
   document.getElementById("picker-t")!.textContent = NAMES[prog];
-  document.getElementById("picker-sub")!.textContent = plans.length ? (prog === "processor" ? "Buy it once, own it. Checkout is a secure Stripe page. Installs on your shop's Windows PC." : prog === "ticket" || prog === "quotes" ? "Buy it once, own it. Checkout is a secure Stripe page. Installs on your PC - your data stays with you. Licence key provided with your installer." : "Pick a plan. Checkout is a secure Stripe page. After you pay, we build your installer with your licence already inside it and send you a private download link. You never type a key.") : "Pricing for this program is set per shop.";
+  document.getElementById("picker-sub")!.textContent = plans.length ? (prog === "processor" ? "Buy it once, own it. Checkout is a secure Stripe page. Installs on your shop's Windows PC." : prog === "ticket" || prog === "quotes" ? "Buy it once, own it. Checkout is a secure Stripe page. Installs on your PC - your data stays with you. Licence key provided with your installer." : "Pick a plan. Checkout is a secure Stripe page. After you pay, we build your installer with your licence already inside it and send you a private download link. You never type a key.") : (prog === "estimating" ? "Steel Estimating is coming soon. Try the demo." : "Pricing for this program is set per shop.");
   const box = document.getElementById("plans")!;
   box.replaceChildren();
   if (!plans.length) {
-    const a = document.createElement("a");
-    a.className = "b"; a.href = `mailto:support@granitemodels.store?subject=${encodeURIComponent(NAMES[prog] + " price")}`; a.textContent = "Ask for a price";
-    box.append(a);
+    if (prog === "estimating") {
+      const note = document.createElement("p");
+      note.textContent = "Steel Estimating is coming soon. Try the demo.";
+      const a = document.createElement("a");
+      a.className = "b";
+      a.href = "https://gma-demo-lab.onrender.com/demos/estimating/";
+      a.textContent = "Try the demo";
+      box.append(note, a);
+    } else {
+      const a = document.createElement("a");
+      a.className = "b"; a.href = `mailto:granitemodels@gmail.com?subject=${encodeURIComponent(NAMES[prog] + " price")}`; a.textContent = "Ask for a price";
+      box.append(a);
+    }
   }
   plans.forEach((p) => {
     const url = p.url;
@@ -54,7 +64,7 @@ function open(prog: string) {
     if (p.textOnly) { box.append(el); return; }
     const a = document.createElement("a"); a.className = "b";
     if (url) { a.href = url; a.target = "_blank"; a.rel = "noopener noreferrer"; a.textContent = "Buy"; }
-    else { a.href = `mailto:support@granitemodels.store?subject=${encodeURIComponent(`${NAMES[prog]}: ${p.name} (${p.price})`)}`; a.textContent = "Email to buy"; }
+    else { a.href = `mailto:granitemodels@gmail.com?subject=${encodeURIComponent(`${NAMES[prog]}: ${p.name} (${p.price})`)}`; a.textContent = "Email to buy"; }
     el.append(a); box.append(el);
   });
   if (typeof dlg.showModal === "function") dlg.showModal(); else document.getElementById(prog)?.scrollIntoView();

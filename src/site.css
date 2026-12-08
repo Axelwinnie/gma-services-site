@@ -709,3 +709,6 @@ fieldset {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.form-sent { border: 2px solid #2e7d32; padding: 0.8rem 1rem; margin: 0 0 1rem; }

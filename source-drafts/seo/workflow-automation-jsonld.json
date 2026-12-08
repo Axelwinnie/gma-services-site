@@ -10,8 +10,13 @@
       "name": "Granite Models Automations",
       "url": "https://granitemodels.store/",
       "email": "granitemodels@gmail.com",
-      "telephone": "+19786473933",
-      "logo": "https://granitemodels.store/assets/brand/gma-logo-clean.png"
+      "logo": "https://granitemodels.store/assets/brand/gma-logo-clean.png",
+      "description": "Based in Manchester, New Hampshire. Shop programs and workflow setup for trade businesses.",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "granitemodels@gmail.com"
+      }
     },
     {
       "@type": "Service",

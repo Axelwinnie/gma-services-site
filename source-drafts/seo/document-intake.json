@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "LocalBusiness"
+      ],
+      "@id": "https://granitemodels.store/#org",
+      "name": "Granite Models Automations",
+      "url": "https://granitemodels.store/",
+      "logo": "https://granitemodels.store/assets/brand/gma-logo-clean.png",
+      "email": "granitemodels@gmail.com",
+      "description": "Based in Manchester, New Hampshire. Shop programs and workflow setup for trade businesses.",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "granitemodels@gmail.com"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://granitemodels.store/document-intake/#service",
+      "name": "Document intake and processing",
+      "serviceType": "Document intake workflow setup",
+      "description": "We map one intake process and can set up a workflow that reads the kinds of files you define and drafts a summary or checklist. A person reviews the draft.",
+      "provider": {
+        "@id": "https://granitemodels.store/#org"
+      },
+      "url": "https://granitemodels.store/document-intake/",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Workflow Map",
+          "price": "249",
+          "priceCurrency": "USD",
+          "description": "Map: 3 business days.",
+          "availability": "https://schema.org/InStock",
+          "url": "https://granitemodels.store/workflow-map/"
+        }
+      ]
+    }
+  ]
+}

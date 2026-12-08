@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Quote and proposal automation | Granite Models Automations</title>
-  <meta name="description" content="Quotes and proposals get rebuilt from scratch. The same information is typed again.">
+  <title>Quote & Proposal Automation for Trade Shops | GMA</title>
+  <meta name="description" content="Stop retyping quotes and proposals. We map one quote process, then build a workflow in your accounts that drafts quotes from your inputs. Map $249.">
   <link rel="canonical" href="https://granitemodels.store/quote-proposal-automation/">
   <link rel="stylesheet" href="/css/site.css">
   <link rel="icon" href="/assets/brand/gma-icon-192.png" type="image/png" sizes="192x192">
@@ -30,6 +30,7 @@
         <summary class="menu-button">Menu</summary>
         <ul class="primary-nav">
           <li><a href="/">Home</a></li>
+          <li><a href="/products/">Shop programs</a></li>
           <li><details class="dropdown"><summary>Workflow Setup</summary><ul class="dropdown-menu">
             <li><a href="/workflow-automation/">Workflow setup hub</a></li>
             <li><a href="/workflow-map/">Workflow Map</a></li>
@@ -98,7 +99,64 @@
   </div>
     </div></article>
   </main>
-  <footer class="site-footer">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "LocalBusiness"
+      ],
+      "@id": "https://granitemodels.store/#org",
+      "name": "Granite Models Automations",
+      "url": "https://granitemodels.store/",
+      "logo": "https://granitemodels.store/assets/brand/gma-logo-clean.png",
+      "email": "granitemodels@gmail.com",
+      "description": "Based in Manchester, New Hampshire. Shop programs and workflow setup for trade businesses.",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "granitemodels@gmail.com"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://granitemodels.store/quote-proposal-automation/#service",
+      "name": "Quote and proposal automation",
+      "serviceType": "Quote and proposal workflow setup",
+      "description": "We map that one process. If you approve a build, we set up a workflow in your accounts that drafts a quote or proposal from the inputs you define. A person reviews it before it goes to a customer.",
+      "provider": {
+        "@id": "https://granitemodels.store/#org"
+      },
+      "url": "https://granitemodels.store/quote-proposal-automation/",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Workflow Map",
+          "price": "249",
+          "priceCurrency": "USD",
+          "description": "Workflow Map: 3 business days ($249).",
+          "availability": "https://schema.org/InStock",
+          "url": "https://granitemodels.store/workflow-map/"
+        },
+        {
+          "@type": "Offer",
+          "name": "One Workflow Build",
+          "priceCurrency": "USD",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": "499",
+            "priceCurrency": "USD"
+          },
+          "description": "One Workflow Build: 7 business days ($499+)."
+        }
+      ]
+    }
+  ]
+}
+</script>
+<footer class="site-footer">
     <div class="wrap footer-grid">
       <div>
         <picture class="lockup lockup-footer">
@@ -110,6 +168,7 @@
       </div>
       <nav aria-label="Footer">
         <ul class="footer-links">
+          <li><a href="/products/">Shop programs</a></li>
           <li><a href="/workflow-automation/">Workflow setup</a></li>
           <li><a href="/workflow-map/">Workflow Map</a></li>
           <li><a href="/fabrication-shop-workflow-map/">Fab shop workflow map</a></li>
