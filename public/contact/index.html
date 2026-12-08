@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Contact | Granite Models Automations</title>
-  <meta name="description" content="Tell Granite Models Automations about one process. This draft form does not send.">
+  <title>Contact Granite Models Automations | Granite Models</title>
+  <meta name="description" content="Send Granite Models Automations a message about a shop program or workflow setup. Use the form or email granitemodels@gmail.com. We reply by email.">
   <link rel="canonical" href="https://granitemodels.store/contact/">
   <link rel="stylesheet" href="/css/site.css">
   <link rel="icon" href="/assets/brand/gma-icon-192.png" type="image/png" sizes="192x192">
@@ -30,6 +30,7 @@
         <summary class="menu-button">Menu</summary>
         <ul class="primary-nav">
           <li><a href="/">Home</a></li>
+          <li><a href="/products/">Shop programs</a></li>
           <li><details class="dropdown"><summary>Workflow Setup</summary><ul class="dropdown-menu">
             <li><a href="/workflow-automation/">Workflow setup hub</a></li>
             <li><a href="/workflow-map/">Workflow Map</a></li>
@@ -70,13 +71,85 @@
       <img src="/assets/photos/f31-1600.webp" alt="A small-business owner working calmly at a laptop in a bright office." width="1600" height="900">
     </picture>
   </figure>
+    <div class="form-sent" id="sent" hidden>
+      <p><strong>Thanks. Your message was sent to Granite Models Automations.</strong> We'll reply by email to the address you entered.</p>
+    </div>
+    
+    <form class="intake" id="contact-form" action="https://formsubmit.co/granitemodels@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="New website message: granitemodels.store contact form">
+      <input type="hidden" name="_next" value="https://granitemodels.store/contact/?sent=1#sent">
+      <input type="hidden" name="_template" value="table">
+      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    
+      <div class="field">
+        <label for="ct-name">Name <span class="req">(required)</span></label>
+        <input id="ct-name" name="name" type="text" autocomplete="name" required maxlength="120">
+      </div>
+    
+      <div class="field">
+        <label for="ct-email">Email <span class="req">(required)</span></label>
+        <input id="ct-email" name="email" type="email" autocomplete="email" required maxlength="200">
+      </div>
+    
+      <div class="field">
+        <label for="ct-business">Business or trade <span class="opt">(optional)</span></label>
+        <input id="ct-business" name="business-or-trade" type="text" autocomplete="organization" maxlength="160" placeholder="For example: fabrication shop, electrical contractor">
+      </div>
+    
+      <div class="field">
+        <label for="ct-interest">Which program or service? <span class="req">(required)</span></label>
+        <select id="ct-interest" name="program-or-service" required>
+          <option value="">Select one</option>
+          <optgroup label="Shop programs">
+            <option>Tool Ticket System</option>
+            <option>Quotes &amp; Proposals</option>
+            <option>Doc Extract</option>
+            <option>File Organizer</option>
+            <option>File Processor</option>
+            <option>Steel Estimating (coming soon)</option>
+          </optgroup>
+          <optgroup label="Steel estimating service">
+            <option>Steel estimate packets</option>
+          </optgroup>
+          <optgroup label="Workflow setup">
+            <option>Workflow Map ($249)</option>
+            <option>One Workflow Build ($499+)</option>
+            <option>Connected Workflows (from $1,200)</option>
+            <option>Fabrication shop workflow map</option>
+            <option>Trade office workflow setup</option>
+            <option>Zapier and Make setup</option>
+            <option>Contractor lead follow-up</option>
+            <option>Quote and proposal automation</option>
+            <option>Document intake</option>
+          </optgroup>
+          <optgroup label="Other">
+            <option>AI document and business packs</option>
+            <option>GMA Trade Workflow Kits</option>
+            <option>Short video ads (from $99)</option>
+            <option>Trade dashboards</option>
+            <option>AI answering service</option>
+            <option>Something else</option>
+          </optgroup>
+        </select>
+      </div>
+    
+      <div class="field">
+        <label for="ct-message">Message <span class="req">(required)</span></label>
+        <textarea id="ct-message" name="message" rows="6" required maxlength="4000"></textarea>
+      </div>
+    
+      <label class="choice"><input type="checkbox" name="consent" required> <span>I understand I shouldn't send passwords or sensitive data here, and that Granite Models Automations will reply by email. <a href="/privacy/">Privacy note</a></span></label>
+    
+      <button class="btn" type="submit">Send message</button>
+      <p class="mut small">We reply by email. Please don't include passwords, card numbers, health information, or bank details.</p>
+    </form>
     <div class="contact-block">
     <div class="contact-callout">
     <p class="contact-phone"><span class="phone-line phone-line-prominent"><a href="tel:+19786473933">(978) 647-3933</a><button type="button" class="phone-copy" data-copy="(978) 647-3933" aria-label="Copy phone number">Copy</button></span></p>
     <p class="phone-note">automated answering service that routes to me.</p>
     <p><a href="mailto:granitemodels@gmail.com?subject=Quote%20request&amp;body=Business%20type%3A%0A%0AThe%20process%3A%0A%0ATools%20used%3A%0A%0A3%20to%205%20examples%3A%0A">Email granitemodels@gmail.com</a></p>
   </div>
-    <p>In the email, include:</p>
+    <p>In the message or email, include:</p>
     <ul>
       <li>Business type</li>
       <li>The process</li>
@@ -100,6 +173,7 @@
       </div>
       <nav aria-label="Footer">
         <ul class="footer-links">
+          <li><a href="/products/">Shop programs</a></li>
           <li><a href="/workflow-automation/">Workflow setup</a></li>
           <li><a href="/workflow-map/">Workflow Map</a></li>
           <li><a href="/fabrication-shop-workflow-map/">Fab shop workflow map</a></li>
@@ -158,6 +232,12 @@
     });
   });
 })();
+</script>
+<script>
+  if (new URLSearchParams(location.search).get("sent") === "1") {
+    var s = document.getElementById("sent");
+    if (s) { s.hidden = false; s.setAttribute("role", "status"); }
+  }
 </script>
 </body>
 </html>

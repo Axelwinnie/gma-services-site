@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "LocalBusiness"
+      ],
+      "@id": "https://granitemodels.store/#org",
+      "name": "Granite Models Automations",
+      "url": "https://granitemodels.store/",
+      "logo": "https://granitemodels.store/assets/brand/gma-logo-clean.png",
+      "email": "granitemodels@gmail.com",
+      "description": "Based in Manchester, New Hampshire. Shop programs and workflow setup for trade businesses.",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "granitemodels@gmail.com"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://granitemodels.store/custom-workflow-systems/#service",
+      "name": "Connected Workflows",
+      "serviceType": "Connected workflow setup",
+      "description": "Connected Workflows covers up to 3 workflows and up to 4 connected apps, with a written scope and a fixed price before you pay.",
+      "provider": {
+        "@id": "https://granitemodels.store/#org"
+      },
+      "url": "https://granitemodels.store/custom-workflow-systems/",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Connected Workflows",
+          "priceCurrency": "USD",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": "1200",
+            "priceCurrency": "USD"
+          },
+          "url": "https://granitemodels.store/contact/"
+        }
+      ]
+    }
+  ]
+}

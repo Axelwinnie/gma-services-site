@@ -1,0 +1,99 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "LocalBusiness"
+      ],
+      "@id": "https://granitemodels.store/#org",
+      "name": "Granite Models Automations",
+      "url": "https://granitemodels.store/",
+      "logo": "https://granitemodels.store/assets/brand/gma-logo-clean.png",
+      "email": "granitemodels@gmail.com",
+      "description": "Based in Manchester, New Hampshire. Shop programs and workflow setup for trade businesses.",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "granitemodels@gmail.com"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://granitemodels.store/ai-document-packs/#service",
+      "name": "AI document and business packs",
+      "serviceType": "Document, quote and drawing packs",
+      "description": "Listed packs below have a live Buy button. It opens Stripe in a new tab. A person still reviews customer-facing output. Pack types without a link are Ask for a quote.",
+      "provider": {
+        "@id": "https://granitemodels.store/#org"
+      },
+      "url": "https://granitemodels.store/ai-document-packs/",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Document Synopsis",
+          "price": "79",
+          "priceCurrency": "USD",
+          "description": "Listed pack.",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Deep Extract + Q&A",
+          "price": "179",
+          "priceCurrency": "USD",
+          "description": "Listed pack.",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Quote Pack: Quote from Scope",
+          "price": "99",
+          "priceCurrency": "USD",
+          "description": "Listed pack.",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Quote Pack: Full Proposal",
+          "price": "249",
+          "priceCurrency": "USD",
+          "description": "Listed pack.",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Quote Pack: Quote + Proposal Bundle",
+          "price": "399",
+          "priceCurrency": "USD",
+          "description": "Listed pack.",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Drawing Pack: Drawing Log (up to 50 sheets)",
+          "price": "149",
+          "priceCurrency": "USD",
+          "description": "Listed pack.",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Drawing Pack: Conformed Set + Revision Log (up to 100 sheets)",
+          "price": "299",
+          "priceCurrency": "USD",
+          "description": "Listed pack.",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Drawing Pack: Large or Rush Conformed Set",
+          "price": "499",
+          "priceCurrency": "USD",
+          "description": "Listed pack.",
+          "availability": "https://schema.org/InStock"
+        }
+      ]
+    }
+  ]
+}

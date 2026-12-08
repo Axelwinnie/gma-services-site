@@ -710,6 +710,9 @@ fieldset {
   html { scroll-behavior: auto; }
 }
 
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.form-sent { border: 2px solid #2e7d32; padding: 0.8rem 1rem; margin: 0 0 1rem; }
+
 /* Demo Lab link (nav + hero) */
 .primary-nav > li > a.nav-demo-lab { color: var(--orange); font-weight: 700; border: 1px solid var(--orange); border-radius: 999px; padding: 0.2rem 0.75rem; min-height: 36px; margin: 4px 0.2rem; }
 .primary-nav > li > a.nav-demo-lab:hover, .primary-nav > li > a.nav-demo-lab:focus-visible { background: var(--orange); color: var(--orange-ink); }

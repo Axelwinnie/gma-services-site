@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "LocalBusiness"
+      ],
+      "@id": "https://granitemodels.store/#org",
+      "name": "Granite Models Automations",
+      "url": "https://granitemodels.store/",
+      "logo": "https://granitemodels.store/assets/brand/gma-logo-clean.png",
+      "email": "granitemodels@gmail.com",
+      "description": "Based in Manchester, New Hampshire. Shop programs and workflow setup for trade businesses.",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "granitemodels@gmail.com"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://granitemodels.store/trade-office-workflow/#service",
+      "name": "Trade office workflow setup",
+      "serviceType": "Workflow automation setup",
+      "description": "We pick one office process, map it, and can build it in the tools you already pay for.",
+      "provider": {
+        "@id": "https://granitemodels.store/#org"
+      },
+      "url": "https://granitemodels.store/trade-office-workflow/",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Workflow Map",
+          "price": "249",
+          "priceCurrency": "USD",
+          "description": "3 business days.",
+          "availability": "https://schema.org/InStock",
+          "url": "https://granitemodels.store/workflow-map/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "LocalBusiness"
+      ],
+      "@id": "https://granitemodels.store/#org",
+      "name": "Granite Models Automations",
+      "url": "https://granitemodels.store/",
+      "logo": "https://granitemodels.store/assets/brand/gma-logo-clean.png",
+      "email": "granitemodels@gmail.com",
+      "description": "Based in Manchester, New Hampshire. Shop programs and workflow setup for trade businesses.",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "granitemodels@gmail.com"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://granitemodels.store/steel-estimating/#service",
+      "name": "Steel estimate packets",
+      "serviceType": "Steel estimating services",
+      "description": "An estimate packet from your drawings. This is a fixed-price file job, not a software subscription. Workbook, summary PDF, and JSON file.",
+      "provider": {
+        "@id": "https://granitemodels.store/#org"
+      },
+      "url": "https://granitemodels.store/steel-estimating/",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Estimate packet, up to 8 sheets",
+          "price": "149",
+          "priceCurrency": "USD",
+          "description": "48 hours after the files and the payment are both in.",
+          "availability": "https://schema.org/InStock",
+          "url": "https://buy.stripe.com/dRmdR97j0a5Tf2f83TdZ60j"
+        },
+        {
+          "@type": "Offer",
+          "name": "Estimate packet, up to 20 sheets",
+          "price": "399",
+          "priceCurrency": "USD",
+          "description": "3 days after the files and the payment are both in.",
+          "availability": "https://schema.org/InStock",
+          "url": "https://buy.stripe.com/aFa7sLeLs7XL4nB6ZPdZ60k"
+        }
+      ]
+    }
+  ]
+}

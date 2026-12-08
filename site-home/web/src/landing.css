@@ -4,7 +4,7 @@
 .pillars { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
 .pillar { --c: var(--orange); display: flex; flex-direction: column; gap: 8px; height: 100%; padding: 18px; border: 1px solid color-mix(in srgb, var(--c) 45%, transparent); border-radius: 10px; background: linear-gradient(180deg, color-mix(in srgb, var(--c) 10%, var(--pan)), var(--pan)); color: var(--ink); text-decoration: none; transition: border-color .2s, transform .2s var(--ease); }
 .pillar.blue { --c: var(--blue); } .pillar.green { --c: var(--green); } .pillar.purple { --c: var(--purple); }
-.pillar b { font-size: 18px; color: #fff; } .pillar span { color: var(--muted); font-size: 15px; flex: 1; }
+.pillar b, .pillar h2 { margin: 0; font: 700 18px/1.25 var(--body); color: #fff; } .pillar span { color: var(--muted); font-size: 15px; flex: 1; }
 .pillar i { font-style: normal; font-weight: 700; color: var(--c); font-size: 14px; }
 .pillar:hover { border-color: var(--c); transform: translateY(-2px); color: var(--ink); }
 .cta-row { display: flex; gap: 10px; flex-wrap: wrap; margin: 22px 0; }

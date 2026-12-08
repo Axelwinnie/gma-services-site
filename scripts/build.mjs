@@ -86,8 +86,9 @@ writePage("/", page({
 }));
 
 writePage(`${base}/`, page({
-  title: "Workflow Automation Setup for Small Businesses",
-  description: "Fixed-price workflow automation for small businesses. We map one process, set it up in your own tools, and a person reviews anything customer-facing. From $249.",
+  title: "Workflow Automation Setup for Small Business | GMA",
+  exactTitle: true,
+  description: "Fixed-price workflow automation for small businesses. We map one process, set it up in your own tools, and a person reviews anything customer-facing.",
   path: `${base}/`,
   active: base,
   crumbs: [["Workflow setup"]],
@@ -119,8 +120,9 @@ writePage("/websites-seo-aeo/", page({
 }));
 
 writePage("/ads-video/", page({
-  title: "Ads and video",
-  description: `Short video ads for contractors and trades, from ${adsPrice}. Ask for a quote. No payment button on this page.`,
+  title: "Short Video Ads for Contractors & Trades from $99 | GMA",
+  exactTitle: true,
+  description: "Short video ads for contractors, trades and small businesses, from $99. Voiceover, branded cards, 16:9, 9:16 and 1:1 exports. Ask for a quote.",
   path: "/ads-video/",
   active: "/ads-video/",
   crumbs: [["Ads and video"]],
@@ -156,8 +158,9 @@ writePage("/about/", page({
 }));
 
 writePage("/contact/", page({
-  title: "Contact",
-  description: `Tell ${brand} about one process. This draft form does not send.`,
+  title: "Contact Granite Models Automations | Granite Models",
+  exactTitle: true,
+  description: "Send Granite Models Automations a message about a shop program or workflow setup. Use the form or email granitemodels@gmail.com. We reply by email.",
   path: "/contact/",
   active: "/contact/",
   crumbs: [["Contact"]],
@@ -201,8 +204,9 @@ writePage("/file-retention-policy/", page({
 }));
 
 writePage("/gma-trades-fit-finder/", page({
-  title: "GMA Trade Workflow Kits (formerly GMA Trades Fit Finder)",
-  description: "Map one trade-business workflow with GMA Trade Workflow Kits (formerly GMA Trades Fit Finder) for ChatGPT. Start with a no-cost process improvement.",
+  title: "Trade Workflow Kits for ChatGPT | Granite Models",
+  exactTitle: true,
+  description: "Map one trade-business workflow for ChatGPT: quote intake, tool checkout, job handoff or document intake. Editable CSV trackers and checklists.",
   path: "/gma-trades-fit-finder/",
   active: "",
   crumbs: [["GMA Trade Workflow Kits (formerly GMA Trades Fit Finder)"]],
@@ -211,7 +215,7 @@ writePage("/gma-trades-fit-finder/", page({
 <p>Measure repeated trade-office administration and get a practical workflow starter kit. Connected version 0.2.0 calculates duplicate-entry and missed-handoff recovery time from rough aggregate counts, supplies editable CSV trackers and checklists, and compares a current-tools path with optional GMA offers.</p>
 <p>Choose quote intake, tool checkout, job handoff, or document intake, with solo and shared-role kits. The files are manual trackers with fictional DEMO examples. They do not synchronize users, send reminders, certify bids or inspections, or operate your software. No customer-record or document upload is needed.</p>
 <p>This is a Granite Models Automations (GMA) product, not an independent comparison service. A purchase is optional. The connected development version is being prepared for host testing; the ChatGPT directory listing is not published and no public installation link is available yet.</p>
-<p>Connected tools send selected choices or aggregate counts to GMA's Render-hosted service. See the <a href="https://granitemodels.store/privacy/">privacy policy</a> and <a href="https://granitemodels.store/terms/">terms</a>. Plugin support: <a href="mailto:support@granitemodels.store">support@granitemodels.store</a>.</p>
+<p>Connected tools send selected choices or aggregate counts to GMA's Render-hosted service. See the <a href="https://granitemodels.store/privacy/">privacy policy</a> and <a href="https://granitemodels.store/terms/">terms</a>. Plugin support: <a href="mailto:granitemodels@gmail.com">granitemodels@gmail.com</a>.</p>
 </div></article>`,
 }));
 
@@ -235,12 +239,14 @@ writePage("/privacy/", page({
 
 
 writePage("/steel-estimating/", page({
-  title: "Steel estimating",
-  description: "Estimate packets from drawings. $149 for up to 8 sheets, and $399 for up to 20.",
+  title: "Steel Estimating Services & Estimate Packets | GMA",
+  exactTitle: true,
+  description: "Steel estimate packets from your drawings: $149 for up to 8 sheets, $399 for up to 20. Workbook, summary PDF and JSON file. A person reviews it.",
   path: "/steel-estimating/",
   active: steelPath,
   crumbs: [["Steel estimating"]],
   main: steelMain(),
+  jsonLd: readJsonLd("steel-estimating.json"),
 }));
 
 writePage("/order-received/", page({
@@ -264,7 +270,8 @@ writePage("/payment-cancelled/", page({
 }), { sitemap: false });
 
 writePage("/workflow-map/", page({
-  title: "Workflow Map ($249): A Fixed-Price Plan Before You Automate",
+  title: "Workflow Map ($249): Plan Before You Automate | GMA",
+  exactTitle: true,
   description: "One process on one page. Fixed price to build it. No call required. Workflow Map is $249. Email three lines to start.",
   path: "/workflow-map/",
   active: "/workflow-map/",
@@ -286,6 +293,8 @@ writeFileSync(join(publicDir, "404.html"), page({
   </div></article>`,
 }));
 
+restoreVitePages();
+publishProgramPages();
 writeSitemap();
 writeLegacyRedirects({ publicDir, siteRoot, domain });
 
@@ -673,7 +682,8 @@ function seoLandingPages() {
   const pages = [
     {
       path: "/zapier-make-consultant/",
-      title: "Zapier and Make Consultant for Small Business",
+      title: "Zapier & Make Setup for Small Business | Granite Models",
+      exactTitle: true,
       description: "Zapier and Make setup done for you. I map one process, give you a fixed price, and build it in the tools you already pay for.",
       active: "/zapier-make-consultant/",
       crumbs: [["Zapier and Make consultant"]],
@@ -682,7 +692,8 @@ function seoLandingPages() {
     },
     {
       path: "/contractor-lead-follow-up/",
-      title: "Lead Follow-Up and CRM Automation for Contractors",
+      title: "Lead Follow-Up & CRM Automation for Contractors | GMA",
+      exactTitle: true,
       description: "Stop losing jobs to missed calls and slow quotes. Follow-up that runs while you are on the job, and you approve every message first.",
       active: "/contractor-lead-follow-up/",
       crumbs: [["Contractor lead follow-up"]],
@@ -691,8 +702,9 @@ function seoLandingPages() {
     },
     {
       path: "/fabrication-shop-workflow-map/",
-      title: "Fabrication Shop Workflow Automation: RFQ and Quote Follow-Up Map",
-      description: `A ${mapPrice} Workflow Map for metal fab and steel shops. I map how RFQs, estimates, quotes, and drawings move through your shop, where they leak, and what to fix first.`,
+      title: "Fab Shop Workflow Map: RFQ & Quote Follow-Up, $249 | GMA",
+      exactTitle: true,
+      description: "A $249 Workflow Map for metal fab and steel shops: how RFQs, estimates, quotes and drawings move, where they leak, and what to fix first.",
       active: "/fabrication-shop-workflow-map/",
       crumbs: [["Workflow Map", "/workflow-map/"], ["Fab shop workflow map"]],
       main: fabShopMapMain(),
@@ -703,6 +715,7 @@ function seoLandingPages() {
     path: item.path,
     page: {
       title: item.title,
+      exactTitle: Boolean(item.exactTitle),
       description: item.description,
       path: item.path,
       active: item.active,
@@ -1006,6 +1019,9 @@ function solutionPages() {
     {
       path: "/quote-proposal-automation/",
       title: "Quote and proposal automation",
+      seoTitle: "Quote & Proposal Automation for Trade Shops | GMA",
+      meta: "Stop retyping quotes and proposals. We map one quote process, then build a workflow in your accounts that drafts quotes from your inputs. Map $249.",
+      jsonLd: readJsonLd("quote-proposal-automation.json"),
       nav: "/quote-proposal-automation/",
       who: "Owner-run shops where someone rebuilds quotes or proposals from notes, emails, or line items.",
       problem: "Quotes and proposals get rebuilt from scratch. The same information is typed again.",
@@ -1021,6 +1037,9 @@ function solutionPages() {
     {
       path: "/document-intake/",
       title: "Document intake and processing",
+      seoTitle: "Document Intake Automation for Trade Offices | GMA",
+      meta: "Map one document intake process, then set up a workflow that reads the files you define and drafts a summary or checklist. A person reviews it.",
+      jsonLd: readJsonLd("document-intake.json"),
       nav: "/document-intake/",
       who: "Offices that receive bid packs, specs, or forms and have someone read and summarize them by hand.",
       problem: "Documents sit until a person has time to pull out the fields that matter.",
@@ -1050,6 +1069,9 @@ function solutionPages() {
     {
       path: "/trade-office-workflow/",
       title: "Trade office workflow setup",
+      seoTitle: "Trade Office Workflow Automation Setup | Granite Models",
+      meta: "Stop retyping job info across quotes, forms and email. We map one office process for contractors and fab shops, then build it in your tools. Map $249.",
+      jsonLd: readJsonLd("trade-office-workflow.json"),
       nav: "/trade-office-workflow/",
       who: "Contractors, fabrication shops, and other owner-run trade offices of about 1-25 people.",
       problem: "The same job information is retyped across quotes, forms, and email. Follow-ups slip.",
@@ -1066,6 +1088,9 @@ function solutionPages() {
     {
       path: "/custom-workflow-systems/",
       title: "Custom business workflow systems",
+      seoTitle: "Connected Workflows for Small Businesses from $1,200 | GMA",
+      meta: "Connected Workflows links up to 3 workflows across up to 4 apps in the tools you already use. Written scope and fixed price before you pay. From $1,200.",
+      jsonLd: readJsonLd("custom-workflow-systems.json"),
       nav: "/custom-workflow-systems/",
       who: "Businesses that need more than one workflow, still inside the tools they already use.",
       problem: "Two or three processes share the same information, and a single map is not the whole job.",
@@ -1080,6 +1105,9 @@ function solutionPages() {
     {
       path: "/ai-document-packs/",
       title: "AI document and business packs",
+      seoTitle: "AI Document, Quote & Drawing Packs | Granite Models",
+      meta: "Fixed-price AI document, quote and drawing packs: Document Synopsis $79, Quote from Scope $99, Full Proposal $249, Drawing Log $149. Buy on Stripe.",
+      jsonLd: readJsonLd("ai-document-packs.json"),
       nav: "/ai-document-packs/",
       who: "Teams that want a repeatable pack of documents from inputs they already have.",
       problem: "Quotes, proposals, summaries, and forms are assembled by hand from the same kinds of source material.",
@@ -1097,12 +1125,14 @@ function solutionPages() {
   return pages.map((item) => ({
     path: item.path,
     page: {
-      title: item.title,
-      description: item.problem,
+      title: item.seoTitle || item.title,
+      exactTitle: Boolean(item.seoTitle),
+      description: item.meta || item.problem,
       path: item.path,
       active: item.nav,
       crumbs: [["Workflow setup", `${base}/`], [item.title]],
       main: solutionMain(item),
+      jsonLd: item.jsonLd,
     },
   }));
 }
@@ -1291,12 +1321,93 @@ function aboutMain() {
   </div></article>`;
 }
 
+function contactFormHtml() {
+  return `<div class="form-sent" id="sent" hidden>
+  <p><strong>Thanks. Your message was sent to Granite Models Automations.</strong> We'll reply by email to the address you entered.</p>
+</div>
+<form class="intake" id="contact-form" action="https://formsubmit.co/${inbox}" method="POST">
+  <input type="hidden" name="_subject" value="New website message: granitemodels.store contact form">
+  <input type="hidden" name="_next" value="${domain}/contact/?sent=1#sent">
+  <input type="hidden" name="_template" value="table">
+  <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <div class="field">
+    <label for="ct-name">Name <span class="req">(required)</span></label>
+    <input id="ct-name" name="name" type="text" autocomplete="name" required maxlength="120">
+  </div>
+  <div class="field">
+    <label for="ct-email">Email <span class="req">(required)</span></label>
+    <input id="ct-email" name="email" type="email" autocomplete="email" required maxlength="200">
+  </div>
+  <div class="field">
+    <label for="ct-business">Business or trade <span class="opt">(optional)</span></label>
+    <input id="ct-business" name="business-or-trade" type="text" autocomplete="organization" maxlength="160" placeholder="For example: fabrication shop, electrical contractor">
+  </div>
+  <div class="field">
+    <label for="ct-interest">Which program or service? <span class="req">(required)</span></label>
+    <select id="ct-interest" name="program-or-service" required>
+      <option value="">Select one</option>
+      <optgroup label="Shop programs">
+        <option>Tool Ticket System</option>
+        <option>Quotes &amp; Proposals</option>
+        <option>Doc Extract</option>
+        <option>File Organizer</option>
+        <option>File Processor</option>
+        <option>Steel Estimating (coming soon)</option>
+      </optgroup>
+      <optgroup label="Steel estimating service">
+        <option>Steel estimate packets</option>
+      </optgroup>
+      <optgroup label="Workflow setup">
+        <option>Workflow Map (${esc(mapPrice)})</option>
+        <option>One Workflow Build (${esc(buildPrice)})</option>
+        <option>Connected Workflows (from ${esc(connectedPrice)})</option>
+        <option>Fabrication shop workflow map</option>
+        <option>Trade office workflow setup</option>
+        <option>Zapier and Make setup</option>
+        <option>Contractor lead follow-up</option>
+        <option>Quote and proposal automation</option>
+        <option>Document intake</option>
+      </optgroup>
+      <optgroup label="Other">
+        <option>AI document and business packs</option>
+        <option>GMA Trade Workflow Kits</option>
+        <option>Short video ads (from ${esc(adsPrice)})</option>
+        <option>Trade dashboards</option>
+        <option>AI answering service</option>
+        <option>Something else</option>
+      </optgroup>
+    </select>
+  </div>
+  <div class="field">
+    <label for="ct-message">Message <span class="req">(required)</span></label>
+    <textarea id="ct-message" name="message" rows="6" required maxlength="4000"></textarea>
+  </div>
+  <label class="choice"><input type="checkbox" name="consent" required> <span>I understand I shouldn't send passwords or sensitive data here, and that ${esc(brand)} will reply by email. <a href="/privacy/">Privacy note</a></span></label>
+  <button class="btn" type="submit">Send message</button>
+  <p class="mut small">We reply by email. Please don't include passwords, card numbers, health information, or bank details.</p>
+</form>
+<script>
+  if (new URLSearchParams(location.search).get("sent") === "1") {
+    var s = document.getElementById("sent");
+    if (s) { s.hidden = false; s.setAttribute("role", "status"); }
+  }
+</script>`;
+}
 function contactMain() {
   return `<article class="section"><div class="wrap">
     <h1>Tell us one process you'd like off your plate.</h1>
     <p class="lede">Three lines is enough: what comes in, what should come out, and who touches it today. We'll reply with whether it fits and a fixed price. Nothing is charged until you approve.</p>
     ${photoFigure("f31", "page-banner", "(max-width: 780px) 100vw, 40rem")}
-    ${formEnabled ? `<p>The form does not send. ${emailFallback()}.</p>${intakeForm("ct")}${formNotes()}` : contactBlock()}
+    ${contactFormHtml()}
+    ${contactCallout(quoteMailto())}
+    <p>In the message or email, include:</p>
+    <ul>
+      <li>Business type</li>
+      <li>The process</li>
+      <li>Tools used</li>
+      <li>3 to 5 examples</li>
+    </ul>
+    <p>Do not send passwords, card numbers, health information, or bank details.</p>
   </div></article>`;
 }
 
@@ -1385,7 +1496,7 @@ function termsMain() {
     <p>GMA Trade Workflow Kits (formerly GMA Trades Fit Finder) is a GMA-owned workflow assistant. Connected tools calculate reported administrative workload from aggregate estimates and supply editable manual starter kits. A reduction percentage is a user-selected hypothetical assumption, not measured savings, a forecast, or proof of product benefit.</p>
     <p>Review outputs before use. The service does not certify quantities, bids, structural designs, code compliance, safety plans, or professional legal, tax, or financial advice. Kits do not synchronize users, send reminders, enforce access controls, or operate business software. No savings, availability, or suitability is guaranteed by an assistant response.</p>
     <p>You may use and edit the included starter kits inside your own business. Do not resell or redistribute them as your own product. Separately purchased GMA products have their own terms. Buying is optional. Current offer and checkout pages govern product features, prices, licenses, payment and refund terms. Custom work requires separately agreed scope and terms.</p>
-    <p>The plugin does not contact GMA or customers, submit forms, execute purchases, or agree work on your behalf. ChatGPT use remains subject to OpenAI's terms. OpenAI does not endorse GMA by hosting or reviewing a plugin. Support: <a href="mailto:support@granitemodels.store">support@granitemodels.store</a>.</p>
+    <p>The plugin does not contact GMA or customers, submit forms, execute purchases, or agree work on your behalf. ChatGPT use remains subject to OpenAI's terms. OpenAI does not endorse GMA by hosting or reviewing a plugin. Support: <a href="mailto:granitemodels@gmail.com">granitemodels@gmail.com</a>.</p>
   </div></article>`;
 }
 
@@ -1426,7 +1537,7 @@ function privacyMain() {
     <p>Version 0.1 is a skills-only assistant. Connected version 0.2.0 sends selected workflow/team choices and the aggregate counts needed for a requested calculation to a GMA-operated service hosted on Render at <a href="https://granite-models-store.onrender.com">granite-models-store.onrender.com</a>. Do not send names, email addresses, customer or employee records, documents, passwords, payment information, confidential drawings, or conversation transcripts. The tools accept fixed choices and bounded aggregate numbers.</p>
     <p>The connected service processes those inputs in memory to calculate reported administrative workload, return workflow options, or supply a starter kit. It does not deliberately write analysis inputs or results to a database, files, or request-body logs. It has no user accounts, cookies, or analytics SDK. Public kit downloads contain fixed templates and fictional DEMO records, not chat or analysis data. Edits to a downloaded tracker stay in the application or storage location you choose; this service does not receive them.</p>
     <p>OpenAI handles the chat and tool results under its terms, privacy policy, and your account or workspace settings. Render processes network and operational metadata to host the service under <a href="https://render.com/privacy">Render's privacy policy</a>. GMA's deletion timeline for separately commissioned jobs does not describe ChatGPT retention or hosting-provider logs.</p>
-    <p>Optional GMA and Payhip links lead to external sites with their own policies. Contacting GMA or purchasing is a separate choice; the plugin does not automatically submit your chat with it. For plugin privacy questions, contact <a href="mailto:support@granitemodels.store">support@granitemodels.store</a>. Use OpenAI's controls and support channels for ChatGPT data requests.</p>
+    <p>Optional GMA and Payhip links lead to external sites with their own policies. Contacting GMA or purchasing is a separate choice; the plugin does not automatically submit your chat with it. For plugin privacy questions, contact <a href="mailto:granitemodels@gmail.com">granitemodels@gmail.com</a>. Use OpenAI's controls and support channels for ChatGPT data requests.</p>
   </div></article>`;
 }
 
@@ -1734,19 +1845,22 @@ function intakeForm(prefix) {
   </form>`;
 }
 
-function page({ title, description, path, active, crumbs, main, jsonLd, noindex = false }) {
+function page({ title, description, path, active, crumbs, main, jsonLd, noindex = false, exactTitle = false }) {
   const canonical = `${domain}${path}`;
   const ld = jsonLd
     ? `\n<script type="application/ld+json">\n${JSON.stringify(jsonLd, null, 2).replaceAll("<", "\\u003c")}\n</script>\n`
     : "";
   const robots = launch && !noindex ? "" : `  <meta name="robots" content="noindex, nofollow">\n`;
   const banner = launch ? "" : `  <p class="draft-flag">Draft site. Not published.</p>\n`;
+  const renderedTitle = exactTitle
+    ? String(title).replaceAll("<", "&lt;").replaceAll(">", "&gt;")
+    : `${esc(title)} | ${esc(brand)}`;
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-${robots}  <title>${esc(title)} | ${esc(brand)}</title>
+${robots}  <title>${renderedTitle}</title>
   <meta name="description" content="${esc(description)}">
   <link rel="canonical" href="${esc(canonical)}">
   <link rel="stylesheet" href="/css/site.css">
@@ -1761,6 +1875,7 @@ ${banner}  <header class="site-header">
         <summary class="menu-button">Menu</summary>
         <ul class="primary-nav">
           ${navItem("/", "Home", active)}
+          ${navItem("/products/", "Shop programs", active)}
           <li><details class="dropdown"><summary>Workflow Setup</summary><ul class="dropdown-menu">
             ${drop(`${base}/`, "Workflow setup hub")}
             ${drop("/workflow-map/", "Workflow Map")}
@@ -1778,12 +1893,15 @@ ${banner}  <header class="site-header">
           ${navItem("/websites-seo-aeo/", "Websites, SEO and AEO", active, true)}
           ${navItem("/ads-video/", "Ads and video", active)}
           ${navItem("/demos/", "Demos", active)}
+          <li><a class="nav-demo-lab" href="https://gma-demo-lab.onrender.com/">Try the Demo Lab</a></li>
           ${navItem("/how-it-works/", "How it works", active)}
           ${navItem("/about/", "About", active)}
+          <li><a href="https://www.gmasupplyco.com/" target="_blank" rel="noopener noreferrer">Merch Store</a></li>
           ${navItem("/contact/", "Contact", active)}
         </ul>
       </details>
       ${callLink("header-call")}
+      <a class="btn secondary header-demo-lab" href="https://gma-demo-lab.onrender.com/">Try the Demo Lab</a>
       <a class="btn header-cta" href="/workflow-map/">Request a Workflow Map</a>
     </div>
   </header>
@@ -1801,6 +1919,7 @@ ${banner}  <header class="site-header">
       </div>
       <nav aria-label="Footer">
         <ul class="footer-links">
+          <li><a href="/products/">Shop programs</a></li>
           <li><a href="${base}/">Workflow setup</a></li>
           <li><a href="/workflow-map/">Workflow Map</a></li>
           <li><a href="/fabrication-shop-workflow-map/">Fab shop workflow map</a></li>
@@ -1811,6 +1930,7 @@ ${banner}  <header class="site-header">
           <li><a href="/demos/">Demos</a></li>
           <li><a href="/how-it-works/">How it works</a></li>
           <li><a href="/about/">About</a></li>
+          <li><a href="https://www.gmasupplyco.com/" target="_blank" rel="noopener noreferrer">Merch Store</a></li>
           <li><a href="/contact/">Contact</a></li>
         </ul>
       </nav>
@@ -1888,8 +2008,14 @@ function syncPrices(data) {
     org["@type"] = ["Organization", "LocalBusiness"];
     org.name = brand;
     org.email = inbox;
-    org.telephone = phoneE164;
+    delete org.telephone;
     org.logo = `${domain}${logoPng}`;
+    org.description = "Based in Manchester, New Hampshire. Shop programs and workflow setup for trade businesses.";
+    org.contactPoint = {
+      "@type": "ContactPoint",
+      contactType: "sales",
+      email: inbox,
+    };
   }
   for (const offer of service.offers || []) {
     if (offer.name === "Workflow Map") offer.price = Number(config.WORKFLOW_MAP_PRICE).toFixed(2);
@@ -1937,9 +2063,14 @@ function orgNode() {
     "@id": `${domain}/#org`,
     name: brand,
     url: `${domain}/`,
-    email: inbox,
-    telephone: phoneE164,
     logo: `${domain}${logoPng}`,
+    email: inbox,
+    description: "Based in Manchester, New Hampshire. Shop programs and workflow setup for trade businesses.",
+    contactPoint: {
+      "@type": "ContactPoint",
+      contactType: "sales",
+      email: inbox,
+    },
   };
 }
 function adsServiceNode() {
@@ -1992,6 +2123,43 @@ function stashPublishedMedia() {
   rmSync(assetStash, { recursive: true, force: true });
   const media = join(publicDir, "assets");
   if (existsSync(media)) cpSync(media, join(assetStash, "assets"), { recursive: true });
+  stashVitePages();
+}
+function stashVitePages() {
+  const viteKeep = join(assetStash, "vite");
+  mkdirSync(viteKeep, { recursive: true });
+  for (const rel of ["index.html", "products/index.html"]) {
+    const src = join(publicDir, rel);
+    if (!existsSync(src)) continue;
+    const dest = join(viteKeep, rel);
+    mkdirSync(dirname(dest), { recursive: true });
+    copyFileSync(src, dest);
+  }
+  const site = join(publicDir, "site");
+  if (existsSync(site)) cpSync(site, join(viteKeep, "site"), { recursive: true });
+}
+function restoreVitePages() {
+  const viteKeep = join(assetStash, "vite");
+  for (const rel of ["index.html", "products/index.html"]) {
+    const src = join(viteKeep, rel);
+    if (!existsSync(src)) continue;
+    const dest = join(publicDir, rel);
+    mkdirSync(dirname(dest), { recursive: true });
+    copyFileSync(src, dest);
+  }
+  const site = join(viteKeep, "site");
+  if (existsSync(site)) cpSync(site, join(publicDir, "site"), { recursive: true });
+}
+function readJsonLd(name) {
+  return JSON.parse(readFileSync(join(siteRoot, "source-drafts", "seo", name), "utf8"));
+}
+function publishProgramPages() {
+  const slugs = ["tool-ticket-system", "quotes-proposals", "doc-extract", "file-organizer", "file-processor"];
+  for (const slug of slugs) {
+    const src = join(siteRoot, "source-drafts", "program-pages", slug, "index.html");
+    if (!existsSync(src)) throw new Error(`Missing program page source for ${slug}`);
+    writePage(`/products/${slug}/`, readFileSync(src, "utf8"));
+  }
 }
 function restoreStashedFile(relPath, dest) {
   const src = join(assetStash, relPath);
@@ -2127,7 +2295,7 @@ function steelMain() {
     <a class="btn" href="${esc(row.url)}" target="_blank" rel="noopener noreferrer">Buy</a>
   </article>`).join("");
   return `<article class="section"><div class="wrap">
-    <h1>Steel estimating</h1>
+    <h1>Steel estimating services: estimate packets from your drawings</h1>
     <p class="lede">An estimate packet from your drawings. This is a fixed-price file job, not a software subscription.</p>
     ${photoFigure("f07", "page-banner", "(max-width: 780px) 100vw, 72rem")}
     <div class="price-grid">${cards}</div>
