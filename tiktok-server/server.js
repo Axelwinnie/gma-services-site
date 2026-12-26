@@ -19,6 +19,9 @@ const MAX_VIDEO = 1000 * 1000 * 1000;      // 1 GB cap for this demo page
 const SESSION_TTL = 12 * 3600 * 1000;
 const COOKIE = 'gma_tt_sid';
 const STATE_COOKIE = 'gma_tt_state';
+// FIX6: states of the owner's PC connect script; answers are forwarded to 127.0.0.1:<port>.
+const FORWARD_STATE = /^gmalocal\.([1-9][0-9]{3,4})\.[A-Za-z0-9_-]{24,}$/;
+const FORWARD_PARAMS = ['code', 'state', 'error', 'error_type'];
 
 const sessions = new Map();   // sid -> {token, openId, expires, csrf, user, upload}
 setInterval(() => {
@@ -48,6 +51,13 @@ function getSession(req) {
   if (!s || s.expires < Date.now()) { sessions.delete(sid); return null; }
   s.sid = sid;
   return s;
+}
+// FIX6: return the loopback port for a gmalocal state (1024-65535), or 0 when it is not one.
+function forwardPort(state) {
+  const m = FORWARD_STATE.exec(state);
+  if (!m) return 0;
+  const port = Number(m[1]);
+  return port >= 1024 && port <= 65535 ? port : 0;
 }
 function send(res, status, body, headers = {}) {
   const nonce = headers['x-nonce'] || '';
@@ -271,6 +281,14 @@ async function handle(req, res) {
   if (p === '/tiktok/callback' && m === 'GET') {
     const clear = cookie(STATE_COOKIE, '', 0);
     const state = url.searchParams.get('state') || '';
+    // FIX6: forward the owner's PC connect answer to 127.0.0.1; no exchange, nothing logged.
+    const fport = forwardPort(state);
+    if (fport) {
+      const fq = new URLSearchParams();
+      for (const name of FORWARD_PARAMS) if (url.searchParams.has(name)) fq.set(name, url.searchParams.get(name));
+      res.writeHead(302, { Location: `http://127.0.0.1:${fport}/callback/?${fq}`, 'Cache-Control': 'no-store', 'Referrer-Policy': 'no-referrer' });
+      return res.end();
+    }
     const want = parseCookies(req)[STATE_COOKIE] || '';
     const bad = (msg, code = 400) => send(res, code, page('Login problem', `<div class="card"><h1>Login problem</h1><p class="err">${esc(msg)}</p><p><a class="btn" href="/tiktok">Back</a></p></div>`, ''), { 'Set-Cookie': clear });
     if (url.searchParams.get('error')) {
